@@ -96,7 +96,7 @@ hyper = "0.14"
 url = "2.2"
 semver = "1"
 clap = { version = "4", features = ["derive"] }
-rand = "0.8"
+rand = "0.9"
 
 [workspace]
 members = [
